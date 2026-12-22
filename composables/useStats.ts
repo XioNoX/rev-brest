@@ -133,9 +133,6 @@ export const useStats = () => {
 
     const wipFeatures = features.filter((feature) => ['wip', 'tested'].includes(feature.properties.status ?? ''));
     const plannedFeatures = features.filter((feature) => ['planned'].includes(feature.properties.status ?? ''));
-    const postponedFeatures = features.filter((feature) =>
-      ['postponed', 'variante-postponed'].includes(feature.properties.status ?? ''),
-    );
     const unknownFeatures = features.filter((feature) =>
       ['unknown', 'variante'].includes(feature.properties.status ?? ''),
     );
@@ -144,7 +141,6 @@ export const useStats = () => {
     const doneDistance = getDistance({ features: doneFeatures });
     const wipDistance = getDistance({ features: wipFeatures });
     const plannedDistance = getDistance({ features: plannedFeatures });
-    const postponedDistance = getDistance({ features: postponedFeatures });
     const unknownDistance = getDistance({ features: unknownFeatures });
 
     function getPercent(distance: number) {

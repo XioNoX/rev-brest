@@ -50,7 +50,6 @@ const gridClass = computed(() => (props.size === 'small' ? 'grid-cols-[48px_1fr]
 const textSizeClass = computed(() => (props.size === 'small' ? 'text-xs' : 'text-sm'));
 const lineHeightClass = computed(() => (props.size === 'small' ? 'h-0.5' : 'h-1'));
 const borderClass = computed(() => (props.size === 'small' ? 'rounded-sm' : 'rounded-md'));
-const xTextClass = computed(() => (props.size === 'small' ? 'text-[12px] -top-[5px]' : '-top-[7px]'));
 </script>
 
 <style scoped>
