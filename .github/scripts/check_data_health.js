@@ -2,8 +2,10 @@ const fs = require('fs');
 const path = require('path');
 const config = require('../../config.json');
 
-(function checkDataHealth() {
-  const links = getAllLinks();
+(async function checkDataHealth() {
+  // Same slugger as @nuxtjs/mdc uses to generate heading ids
+  const { default: Slugger } = await import('github-slugger');
+  const links = getAllLinks(Slugger);
   checkJsonFilesAreValid();
   checkGeoJsonDataHealth({ links });
   checkCompteursDataHealth();
@@ -26,13 +28,16 @@ function checkJsonFilesAreValid(directory = 'content') {
   });
 }
 
-function getAllLinks() {
+function getAllLinks(Slugger) {
   const links = [];
   const titleRegex = /^(#+)\s+(.*)/gm;
 
   fs.readdirSync('content/voies-cyclables').forEach((file) => {
     if (file.endsWith('.md')) {
       const voieLyonnaiseNumber = file.match(/\d+/g);
+      const pageLink = `/${config.slug}-${voieLyonnaiseNumber}`;
+      // link to the page itself (no anchor)
+      links.push(pageLink);
 
       const filePath = path.join('content/voies-cyclables', file);
       const markdownContent = fs.readFileSync(filePath, 'utf8');
@@ -41,27 +46,17 @@ function getAllLinks() {
       const htmlTitleRegex = /<h[1-6]\s+id="([^"]+)"[^>]*>(.*?)<\/h[1-6]>/gm;
       let htmlMatch;
       while ((htmlMatch = htmlTitleRegex.exec(markdownContent)) !== null) {
-        const link = htmlMatch[1];
-        links.push(`/${config.slug}-${voieLyonnaiseNumber}#${link}`);
+        links.push(`${pageLink}#${htmlMatch[1]}`);
       }
 
+      // markdown headings: mimic @nuxtjs/mdc (github-slugger, then collapse dashes)
+      const slugger = new Slugger();
       let match;
       while ((match = titleRegex.exec(markdownContent)) !== null) {
-        // Extracting the title
-        const title = match[2];
-        // Remove HTML tags if any
-        const cleanTitle = title
-          .replace(/<\/?[^>]+(>|$)/g, '')
-          .replace(/\//g, '')
-          .replace(/[(),*']/g, '');
-
-        // Replace spaces with hyphens and convert to lower case
-        const link = cleanTitle
-          .trim()
-          .toLowerCase()
-          .replace(/\s+-\s+/g, '-')
-          .replace(/\s+/g, '-');
-        links.push(`/${config.slug}-${voieLyonnaiseNumber}#${link}`);
+        // Remove HTML tags and markdown emphasis if any
+        const title = match[2].replace(/<\/?[^>]+(>|$)/g, '').replace(/[*_`]/g, '');
+        const link = slugger.slug(title).replace(/-+/g, '-').replace(/^-|-$/g, '').replace(/^(\d)/, '_$1');
+        links.push(`${pageLink}#${link}`);
       }
     }
   });

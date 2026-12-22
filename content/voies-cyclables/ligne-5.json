@@ -24,7 +24,7 @@
         "name": "Rue de Maissin",
         "status": "planned",
         "type": "inconnu",
-        "link": "/brev-5#TODO",
+        "link": "/brev-5#rue-de-maissin",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -89,7 +89,7 @@
         "name": "Pont de l'Harteloire",
         "status": "planned",
         "type": "bidirectionnelle",
-        "link": "/brev-5#TODO",
+        "link": "/brev-5#pont-de-lharteloire-rue-lamotte-picquet",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -113,7 +113,7 @@
         "name": "Rue Lamotte Picquet",
         "status": "planned",
         "type": "bidirectionnelle",
-        "link": "/brev-5#TODO",
+        "link": "/brev-5#pont-de-lharteloire-rue-lamotte-picquet",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -157,7 +157,7 @@
         "name": "Rue Paul Doumer",
         "status": "done",
         "type": "bilaterale",
-        "link": "/brev-5#TODO",
+        "link": "/brev-5",
         "quality": "satisfactory"
       },
       "geometry": {
@@ -183,7 +183,7 @@
         "status": "done",
         "doneAt": "14/02/2026",
         "type": "bilaterale",
-        "link": "/brev-5#TODO",
+        "link": "/brev-5",
         "quality": "satisfactory"
       },
       "geometry": {
@@ -207,7 +207,7 @@
         "name": "Montaigne à porte de Gouesnou",
         "status": "unknown",
         "type": "inconnu",
-        "link": "/brev-5#TODO",
+        "link": "/brev-5",
         "quality": "unsatisfactory"
       },
       "geometry": {

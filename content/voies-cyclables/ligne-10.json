@@ -8,7 +8,7 @@
         "name": "Avenue de l'École Navale",
         "status": "done",
         "type": "inconnu",
-        "link": "/brev-10#TODO",
+        "link": "/brev-10#avenue-de-lécole-navale-rue-émile-rousse",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -40,7 +40,7 @@
         "name": "Rue Emille Rousse",
         "status": "planned",
         "type": "inconnu",
-        "link": "/brev-10#TODO",
+        "link": "/brev-10#avenue-de-lécole-navale-rue-émile-rousse",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -78,7 +78,7 @@
         "status": "done",
         "doneAt": "23/06/2012",
         "type": "bidirectionnelle",
-        "link": "/brev-10#TODO",
+        "link": "/brev-10#bd-de-plymouth-rue-du-19-mars-1962",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -150,7 +150,7 @@
         "name": "Rue de Guilers",
         "status": "unknown",
         "type": "aucun",
-        "link": "/brev-10#TODO",
+        "link": "/brev-10",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -174,7 +174,7 @@
         "name": "Rue de Kervallon",
         "status": "done",
         "type": "aucun",
-        "link": "/brev-10#TODO",
+        "link": "/brev-10",
         "quality": "satisfactory"
       },
       "geometry": {
@@ -290,7 +290,7 @@
         "name": "Arrière Garde",
         "status": "done",
         "type": "voie-verte",
-        "link": "/brev-10#TODO",
+        "link": "/brev-10",
         "quality": "satisfactory"
       },
       "geometry": {
@@ -334,7 +334,7 @@
         "name": "Rue Matthieu Gallou, Vibert, Kergoat",
         "status": "unknown",
         "type": "aucun",
-        "link": "/brev-10#TODO",
+        "link": "/brev-10#rue-matthieu-gallou-vibert-kergoat",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -410,7 +410,7 @@
         "name": "Alternative à Rue Paul Vibert",
         "status": "variante",
         "type": "aucun",
-        "link": "/brev-10#TODO",
+        "link": "/brev-10#rue-matthieu-gallou-vibert-kergoat",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -442,7 +442,7 @@
         "name": "Rue De Kermenguy, Drogou",
         "status": "unknown",
         "type": "inconnu",
-        "link": "/brev-10#TODO",
+        "link": "/brev-10#rue-de-kermenguy-rue-drogou",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -502,7 +502,7 @@
         "name": "Rue Cuirassé Bretagne, Chevreul",
         "status": "unknown",
         "type": "inconnu",
-        "link": "/brev-10#TODO",
+        "link": "/brev-10",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -554,7 +554,7 @@
         "name": "Rue Mirabeau",
         "status": "unknown",
         "type": "inconnu",
-        "link": "/brev-10#TODO",
+        "link": "/brev-10",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -602,7 +602,7 @@
         "name": "Rue Jules Lesven",
         "status": "unknown",
         "type": "inconnu",
-        "link": "/brev-10#TODO",
+        "link": "/brev-10",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -710,7 +710,7 @@
         "name": "Rue Albert Louppe",
         "status": "unknown",
         "type": "inconnu",
-        "link": "/brev-10#TODO",
+        "link": "/brev-10",
         "quality": "unsatisfactory"
       },
 
@@ -779,7 +779,7 @@
         "name": "Rue de Quimper",
         "status": "unknown",
         "type": "inconnu",
-        "link": "/brev-10#TODO",
+        "link": "/brev-10",
         "quality": "unsatisfactory"
       },
       "geometry": {

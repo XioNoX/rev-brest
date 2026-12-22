@@ -769,7 +769,7 @@
         "status": "done",
         "type": "bidirectionnelle",
         "doneAt": "01/05/2026",
-        "link": "/brev-2#route-de-saint-renan",
+        "link": "/brev-2",
         "quality": "satisfactory"
       },
       "geometry": {

@@ -23,7 +23,7 @@
         "name": "Route du Mescleuziou",
         "status": "unknown",
         "type": "inconnu",
-        "link": "/brev-7#TODO",
+        "link": "/brev-7",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -108,7 +108,7 @@
         "name": "Route du Dellec (nord)",
         "status": "unknown",
         "type": "aucun",
-        "link": "/brev-7#TODO",
+        "link": "/brev-7",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -156,7 +156,7 @@
         "name": "Rue de Brest",
         "status": "planned",
         "type": "bidirectionnelle",
-        "link": "/brev-7#TODO",
+        "link": "/brev-7",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -200,7 +200,7 @@
         "name": "Routes de Trénen et de la Trinité",
         "status": "planned",
         "type": "aucun",
-        "link": "/brev-7#TODO",
+        "link": "/brev-7",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -428,7 +428,7 @@
         "name": "Route de Saint-Pierre",
         "status": "done",
         "type": "bidirectionnelle",
-        "link": "/brev-7#TODO",
+        "link": "/brev-7",
         "quality": "satisfactory"
       },
       "geometry": {
@@ -640,7 +640,7 @@
         "name": "Chemin",
         "status": "unknown",
         "type": "voie-verte",
-        "link": "/brev-7#TODO",
+        "link": "/brev-7",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -745,7 +745,7 @@
         "name": "Allée des Noisetiers",
         "status": "unknown",
         "type": "aucun",
-        "link": "/brev-7#TODO",
+        "link": "/brev-7",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -898,7 +898,7 @@
         "name": "Rue de Lez-Huel",
         "status": "unknown",
         "type": "aucun",
-        "link": "/brev-7#TODO",
+        "link": "/brev-7",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -974,7 +974,7 @@
         "name": "Chemin de la Ligne",
         "status": "done",
         "type": "aucun",
-        "link": "/brev-7#TODO",
+        "link": "/brev-7",
         "quality": "satisfactory"
       },
       "geometry": {
@@ -1046,7 +1046,7 @@
         "name": "Chemin de Lostennic, Traon Bihan, Moulin Vieux",
         "status": "done",
         "type": "aucun",
-        "link": "/brev-7#TODO",
+        "link": "/brev-7",
         "quality": "satisfactory"
       },
       "geometry": {
@@ -1250,7 +1250,7 @@
         "name": "Rue du Souvenir Français",
         "status": "done",
         "type": "voie-verte",
-        "link": "/brev-7#TODO",
+        "link": "/brev-7",
         "quality": "satisfactory"
       },
       "geometry": {
@@ -1298,7 +1298,7 @@
         "name": "Rues du Brecon et des Moulins",
         "status": "unknown",
         "type": "aucun",
-        "link": "/brev-7#TODO",
+        "link": "/brev-7",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -1415,7 +1415,7 @@
         "name": "Gouesnou - Guipavas",
         "status": "unknown",
         "type": "aucun",
-        "link": "/brev-7#TODO",
+        "link": "/brev-7",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -1672,7 +1672,7 @@
         "name": "D67 - Guipavas Relecq-Kerhuon",
         "status": "unknown",
         "type": "aucun",
-        "link": "/brev-7#TODO",
+        "link": "/brev-7",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -1884,7 +1884,7 @@
         "name": "Brizeux, Pasteur, Keriguel, De Gaulle",
         "status": "unknown",
         "type": "inconnu",
-        "link": "/brev-7#TODO",
+        "link": "/brev-7",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -1993,7 +1993,7 @@
         "name": "Rue Gay-Lussac",
         "status": "unknown",
         "type": "inconnu",
-        "link": "/brev-7#TODO",
+        "link": "/brev-7",
         "quality": "unsatisfactory"
       },
       "geometry": {

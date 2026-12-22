@@ -516,7 +516,7 @@
         "name": "Boulevard de l'Europe (Debussy-Robespierre)",
         "status": "unknown",
         "type": "inconnu",
-        "link": "/brev-3#TODO",
+        "link": "/brev-3#boulevard-de-leurope",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -540,7 +540,7 @@
         "name": "Boulevard de l'Europe (centre)",
         "status": "unknown",
         "type": "inconnu",
-        "link": "/brev-3#TODO",
+        "link": "/brev-3#boulevard-de-leurope",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -592,7 +592,7 @@
         "name": "Boulevard de l'Europe (est)",
         "status": "done",
         "type": "bilaterale",
-        "link": "/brev-3#TODO",
+        "link": "/brev-3#boulevard-de-leurope",
         "quality": "satisfactory"
       },
       "geometry": {
@@ -628,7 +628,7 @@
         "name": "Kerlaurent, Penaud, Chedid",
         "status": "unknown",
         "type": "aucun",
-        "link": "/brev-3#TODO",
+        "link": "/brev-3",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -780,7 +780,7 @@
         "name": "Charcot, Kerscao",
         "status": "unknown",
         "type": "aucun",
-        "link": "/brev-3#TODO",
+        "link": "/brev-3",
         "quality": "unsatisfactory"
       },
       "geometry": {
@@ -861,7 +861,7 @@
         "name": "Rue Gay-Lussac",
         "status": "unknown",
         "type": "inconnu",
-        "link": "/brev-3#TODO",
+        "link": "/brev-3",
         "quality": "unsatisfactory"
       },
       "geometry": {
