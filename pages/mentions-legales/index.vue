@@ -107,8 +107,7 @@
           détails écrits des tronçons de chaque ligne doivent faire systématiquement mention du nom de la plateforme «
           Cyclopolis » (avec lien vers <a href="https://cyclopolis.fr" target="_blank">https://cyclopolis.fr</a>) et du
           nom de l’association contributrice « {{ getAssoName() }} » (avec lien vers
-          <a :href="`${getAssoLink()}`" target="_blank">{{ getAssoLink() }}</a
-          >).
+          <a :href="`${getAssoLink()}`" target="_blank">{{ getAssoLink() }}</a>).
         </p>
 
         <h2>Limitation de responsabilité</h2>
