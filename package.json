@@ -37,7 +37,7 @@
   },
   "dependencies": {
     "@dwayneparton/geojson-to-gpx": "^0.2.0",
-    "@maplibre/maplibre-gl-geocoder": "^1.9.4",
+    "@maplibre/maplibre-gl-geocoder": "^1.10.0",
     "@panoramax/web-viewer": "^4.4.0",
     "@vueuse/core": "^14.2.1",
     "better-sqlite3": "^12.8.0",
