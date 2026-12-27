@@ -16,7 +16,7 @@
   },
   "devDependencies": {
     "@headlessui/vue": "^1.7.23",
-    "@nuxt/content": "^3.16.1",
+    "@nuxt/content": "^3.17.0",
     "@nuxt/eslint": "^1.17.0",
     "@nuxt/icon": "^2.2.1",
     "@nuxt/test-utils": "^4.0.2",
